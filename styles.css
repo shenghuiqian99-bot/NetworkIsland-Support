@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f4f5f8;
+  color: #111318;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  width: min(760px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+header {
+  border-bottom: 1px solid #d8dbe2;
+  padding-bottom: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+h2 {
+  margin-top: 32px;
+  font-size: 22px;
+}
+
+p,
+li {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a {
+  color: #0768d7;
+}
+
+.muted {
+  color: #626773;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a + a {
+  margin-left: 20px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #111318;
+    color: #f5f6f8;
+  }
+
+  header {
+    border-color: #343841;
+  }
+
+  a {
+    color: #69aaf9;
+  }
+
+  .muted {
+    color: #a8adb7;
+  }
+}
